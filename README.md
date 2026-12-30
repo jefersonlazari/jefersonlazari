@@ -14,7 +14,7 @@ After 10 years in banking, progressing from intern to branch manager, I'm now fo
 **Certifications**
 - ✔️ AWS Certified Cloud Practitioner (CLF-C02)
 - ✔️ Microsoft Certified: Azure Fundamentals (AZ-900)
-- ⏳ GitHub Foundations (GH-900), December 2026 *(in progress)*
+- ✔️ GitHub Foundations (GH-900)
 
 **Next Steps**
 - ⏳ Complete the **Foundational C# with Microsoft Certification** (Microsoft Learn & freeCodeCamp)
